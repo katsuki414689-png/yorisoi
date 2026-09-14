@@ -1,0 +1,116 @@
+// このファイルは「よりそい」のデータベース定義です。
+// 詳細: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+// 職員アカウント
+model Staff {
+  id           String   @id @default(cuid())
+  loginId      String   @unique
+  passwordHash String
+  name         String
+  createdAt    DateTime @default(now())
+
+  responses DailyRecord[] @relation("RespondedBy")
+}
+
+// 利用者
+model Client {
+  id        String   @id @default(cuid())
+  name      String
+  isActive  Boolean  @default(true)
+  sortOrder Int      @default(0)
+  createdAt DateTime @default(now())
+
+  records DailyRecord[]
+}
+
+// 朝食
+enum BreakfastStatus {
+  EATEN
+  NOT_EATEN
+}
+
+// 服薬
+enum MedicationStatus {
+  TAKEN
+  NOT_TAKEN
+  NONE
+}
+
+// 体調・気分の5段階
+enum ConditionLevel {
+  VERY_GOOD
+  GOOD
+  NORMAL
+  SLIGHTLY_BAD
+  BAD
+}
+
+enum MoodLevel {
+  VERY_GOOD
+  GOOD
+  NORMAL
+  SLIGHTLY_DOWN
+  VERY_DOWN
+}
+
+// アラート色分け
+enum AlertLevel {
+  GREEN
+  YELLOW
+  RED
+}
+
+// 職員の対応状況
+enum ResponseStatus {
+  UNCONFIRMED
+  SPOKEN_TO
+  INTERVIEWED
+  OBSERVING
+  OTHER
+}
+
+// 利用者が毎日入力する体調記録
+model DailyRecord {
+  id     String @id @default(cuid())
+  client Client @relation(fields: [clientId], references: [id])
+  clientId String
+
+  // その日の記録(日付単位で1件、日をまたいだ再送信は上書き)
+  recordDate DateTime
+  // 実際に送信された日時(自動記録)
+  recordedAt DateTime @default(now())
+
+  temperature Float?
+  sleepHours  Float?
+  breakfast   BreakfastStatus
+  medication  MedicationStatus
+  condition   ConditionLevel
+  mood        MoodLevel
+
+  hasConsultation   Boolean @default(false)
+  consultationText  String?
+
+  alertLevel AlertLevel
+
+  status       ResponseStatus @default(UNCONFIRMED)
+  responseNote String?
+  respondedBy   Staff?  @relation("RespondedBy", fields: [respondedById], references: [id])
+  respondedById String?
+  respondedAt   DateTime?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([clientId, recordDate])
+  @@index([recordDate])
+  @@index([clientId])
+}
