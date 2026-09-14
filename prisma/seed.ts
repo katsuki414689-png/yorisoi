@@ -1,34 +1,44 @@
+import "dotenv/config";
 import { PrismaClient } from "../src/generated/prisma/client";
-import { PrismaBetterSqlite3 } from "@prisma/adapter-better-sqlite3";
+import { PrismaLibSql } from "@prisma/adapter-libsql";
 import bcrypt from "bcryptjs";
 
-const adapter = new PrismaBetterSqlite3({ url: process.env.DATABASE_URL ?? "file:./dev.db" });
+const adapter = new PrismaLibSql({
+  url: process.env.DATABASE_URL ?? "file:./dev.db",
+  authToken: process.env.DATABASE_AUTH_TOKEN,
+});
 const prisma = new PrismaClient({ adapter });
 
+// 本番では INITIAL_STAFF_PASSWORD を指定し、サンプル利用者は作らない
+const productionPassword = process.env.INITIAL_STAFF_PASSWORD;
+
 async function main() {
-  const passwordHash = await bcrypt.hash("password123", 10);
+  const password = productionPassword ?? "password123";
+  const passwordHash = await bcrypt.hash(password, 10);
 
   await prisma.staff.upsert({
     where: { loginId: "staff01" },
-    update: {},
+    update: productionPassword ? { passwordHash } : {},
     create: {
       loginId: "staff01",
       passwordHash,
-      name: "山田 職員",
+      name: "管理者",
     },
   });
 
-  const sampleClients = ["佐藤 太郎", "鈴木 花子", "高橋 次郎", "田中 美咲"];
-  for (let i = 0; i < sampleClients.length; i++) {
-    const name = sampleClients[i];
-    const existing = await prisma.client.findFirst({ where: { name } });
-    if (!existing) {
-      await prisma.client.create({ data: { name, sortOrder: i } });
+  if (!productionPassword) {
+    const sampleClients = ["佐藤 太郎", "鈴木 花子", "高橋 次郎", "田中 美咲"];
+    for (let i = 0; i < sampleClients.length; i++) {
+      const name = sampleClients[i];
+      const existing = await prisma.client.findFirst({ where: { name } });
+      if (!existing) {
+        await prisma.client.create({ data: { name, sortOrder: i } });
+      }
     }
   }
 
   console.log("シードデータを投入しました。");
-  console.log("職員ログイン: ID=staff01 / パスワード=password123");
+  console.log(`職員ログイン: ID=staff01 / パスワード=${productionPassword ? "(指定した値)" : password}`);
 }
 
 main()

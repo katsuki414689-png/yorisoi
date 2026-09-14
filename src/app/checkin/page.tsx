@@ -1,6 +1,8 @@
 import { prisma } from "@/lib/prisma";
 import { CheckinWizard } from "./CheckinWizard";
 
+export const dynamic = "force-dynamic";
+
 export default async function CheckinPage() {
   const clients = await prisma.client.findMany({
     where: { isActive: true },
