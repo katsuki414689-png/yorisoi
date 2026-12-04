@@ -5,8 +5,23 @@ Claudeに指示するだけで縦型のSNS動画（TikTok・Instagramリール�
 
 ## 仕組み（今の編集環境）
 
-CapCutもHyperFramesも使っていません。動画は、Claudeの作業環境（クラウド上のLinux）で
-**ffmpeg（動画処理の定番ソフト）とPython** を使って作っています。
+動画は、Claudeの作業環境（クラウド上のLinux）で作ります。書き出し方は2通りあり、同じ編集指示（JSON）を使えます。
+
+| 書き出し方 | コマンド | 向いている動画 |
+|---|---|---|
+| **HyperFrames**（HeyGenのオープンソース。HTMLとChromeで描いて動画にする） | `hf_build.py` | 縁取り・影・箱・動きなど、文字のデザインを作り込む動画（標準） |
+| ffmpeg＋字幕 | `render.py` | 素早く下書きを確認したいとき（HyperFramesより数倍速い） |
+
+HyperFramesは `hf/` に、バージョンを固定して入れています（hyperframes 0.9.71・gsap 3.15.1・
+@fontsource/noto-sans-jp 5.3.1。いずれも公開から2週間以上たった版）。
+初回は `cd video-studio/hf && npm ci` で入ります。HyperFramesの利用状況の送信は止めています。
+
+### フォント
+参考にした「70日後にオープンするラーメン屋」の字幕は、ゼロの縦長の形・数字の形・かなの形の比較から、
+**Noto Sans JP Black（源ノ角ゴシック Heavy と同じデザイン）に最も近い**と判断しました（推定）。
+SIL Open Font Licenseで、商用利用もできます。npm（@fontsource）から取得しています。
+候補として M PLUS 1p・Zen Kaku Gothic New・Murecho・M PLUS 1・Zen Maru Gothic も並べて比べました。
+CapCut専用のフォントは外部から取得できないため、CapCutで作る場合はCapCut内で一番近いものを選びます。
 
 ```
 撮影素材（スマホ） ─▶ チャットに添付
@@ -38,9 +53,18 @@ review.py ─▶ 自動チェック（形式・位置情報・字幕のはみ出
 Claudeは `specs/` に編集指示（JSON）を書き、次の2つを実行します。
 
 ```bash
-python3 video-studio/render.py video-studio/specs/<名前>.json [--capcut-pack]
-python3 video-studio/review.py video-studio/specs/<名前>.json
+python3 video-studio/hf_build.py video-studio/specs/<名前>.json      # HyperFramesで書き出し（標準）
+python3 video-studio/render.py video-studio/specs/<名前>.json [--capcut-pack]   # 下書き・CapCut用素材
+python3 video-studio/review.py video-studio/specs/<名前>.json        # 自動チェック
 ```
+
+`hf_build.py` は `output/<名前>_hf/` にHyperFramesのプロジェクト（index.html）も残します。
+HyperFramesのデスクトップアプリやプレビューで開いて、手で微調整することもできます。
+
+### 書き出し時間の目安
+HyperFramesはChromeで1コマずつ描くため、20秒の動画で数分かかります。
+iPhoneのHDR動画は先にSDR（通常の色）に変換し、色の情報も通常の色として書き込みます。
+HDRのままだと、HyperFramesが重いHDR用の処理に切り替わり、大幅に遅くなります。
 
 ### 2. レビュー体制（3段階）
 | 段階 | 誰が | 何を見るか | 止まる条件 |
@@ -68,7 +92,11 @@ Claude Codeでは「video-reviewerで①をレビューして」と頼むと起�
 CapCutで細かく仕上げたい場合は `--capcut-pack` の素材セットを使います。
 有志のMCPサーバーは、Windowsパソコンをこのセッションにつなぎ、安全確認をしてから導入を検討します。
 
-## 今後の選択肢
-- **HyperFrames**（HeyGenのオープンソース）：HTMLで画面を作って動画にする仕組み。
-  文字のアニメーションを凝りたくなったら、render.py の代わりに使うことを検討します。
+## テンプレート
+| ファイル | 用途 |
+|---|---|
+| `templates/link_brand.json` | LINKかちがわの投稿用（オレンジ系・ブランド標準） |
+| `templates/test_reference_style.json` | **非公開テスト専用**。参考アカウントの見た目の再現。投稿には使わない |
+
+## 補足
 - 投稿用のBGMは、権利の関係でファイルに入れず、SNSアプリの商用音源から付けます。

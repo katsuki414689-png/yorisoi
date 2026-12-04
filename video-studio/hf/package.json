@@ -1,0 +1,10 @@
+{
+  "name": "link-kachigawa-hyperframes",
+  "private": true,
+  "description": "動画スタジオ用 HyperFrames 実行環境（バージョン固定）",
+  "dependencies": {
+    "@fontsource/noto-sans-jp": "5.3.1",
+    "gsap": "3.15.1",
+    "hyperframes": "0.9.71"
+  }
+}

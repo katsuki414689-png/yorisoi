@@ -89,5 +89,31 @@
   "review": {
     "min_duration": 10,
     "max_duration": 60
+  },
+  "hf": {
+    "font_package": "noto-sans-jp",
+    "font_family": "Noto Sans JP",
+    "font_weight": 900,
+    "caption": {
+      "stroke": "orange",
+      "stroke_width": 16,
+      "shadow": "7px 0px 0 #5A3A1E,-7px 0px 0 #5A3A1E,0px 7px 0 #5A3A1E,0px -7px 0 #5A3A1E,5px 5px 0 #5A3A1E,-5px 5px 0 #5A3A1E,5px -5px 0 #5A3A1E,-5px -5px 0 #5A3A1E,0 10px 14px rgba(0,0,0,.35)",
+      "pop": true,
+      "line_height": 1.12
+    },
+    "classes": {
+      "badge": {
+        "anchor": "right",
+        "css": "display:inline-block;font-size:58px;color:#fff;background:#F08A24;padding:10px 22px;border-radius:10px"
+      },
+      "label": {
+        "anchor": "left",
+        "css": "display:inline-block;font-size:54px;color:#fff;background:#333333;padding:8px 18px;border-radius:8px"
+      },
+      "sub": {
+        "anchor": "center",
+        "css": "display:inline-block;font-size:58px;color:#fff;-webkit-text-stroke:12px #5A3A1E;paint-order:stroke fill"
+      }
+    }
   }
 }

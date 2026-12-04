@@ -1,0 +1,80 @@
+{
+  "name": "【非公開テスト専用】参考アカウントの見た目の再現（投稿用に使わない）",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "font": {
+    "name": "Noto Sans CJK JP Black",
+    "file": "NotoSansCJK-Black.ttc"
+  },
+  "colors": {
+    "white": "#FFFFFF",
+    "yellow": "#FFF100",
+    "red": "#E60012",
+    "boxred": "#D7000F",
+    "ink": "#1A1A1A"
+  },
+  "caption": {
+    "positions": {
+      "top": 400,
+      "mid": 576
+    },
+    "default_position": "mid",
+    "auto_size": {
+      "width_ratio": 0.86,
+      "glyph_ratio": 0.69,
+      "min": 130,
+      "max": 520
+    },
+    "fill": "white",
+    "outline": {
+      "color": "ink",
+      "width": 6
+    },
+    "pop": false
+  },
+  "overlay_styles": {},
+  "hf": {
+    "font_package": "noto-sans-jp",
+    "font_family": "Noto Sans JP",
+    "font_weight": 900,
+    "caption": {
+      "stroke": "ink",
+      "stroke_width": 12,
+      "stroke_for": {
+        "red": "white"
+      },
+      "shadow": "0 7px 14px rgba(0,0,0,.6)",
+      "pop": false,
+      "line_height": 1.1
+    },
+    "classes": {
+      "tbox": {
+        "anchor": "center",
+        "css": "display:inline-block;font-size:148px;line-height:1.08;color:#fff;background:#D7000F;padding:2px 18px;margin:0"
+      },
+      "tbig": {
+        "anchor": "center",
+        "css": "display:inline-block;font-size:262px;line-height:1;color:#E60012;-webkit-text-stroke:24px #fff;paint-order:stroke fill;text-shadow:0 9px 16px rgba(0,0,0,.5)"
+      },
+      "tsub": {
+        "anchor": "center",
+        "css": "display:inline-block;font-size:66px;line-height:1.15;color:#FFF100;-webkit-text-stroke:12px #E60012;paint-order:stroke fill"
+      },
+      "rbox": {
+        "anchor": "center",
+        "css": "display:inline-block;font-size:200px;line-height:1.1;color:#fff;background:#E60012;padding:0 20px;margin:4px 0"
+      },
+      "remain": {
+        "anchor": "center",
+        "css": "display:inline-block;font-size:150px;color:#FFF100;-webkit-text-stroke:14px #1A1A1A;paint-order:stroke fill"
+      }
+    }
+  },
+  "review": {
+    "min_duration": 10,
+    "max_duration": 60
+  }
+}

@@ -173,7 +173,7 @@ def main():
             f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},setsar=1,format=yuv420p"
         p = work / f"seg{i:03d}.mp4"
         run(["ffmpeg", "-v", "error", "-y", "-ss", str(cl["in"]), "-t", str(cl["dur"]), "-i", str(src),
-             "-vf", vf, "-an", "-c:v", "libx264", "-preset", "medium", "-crf", "18", str(p)])
+             "-vf", vf, "-an", "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709", "-c:v", "libx264", "-preset", "medium", "-crf", "18", str(p)])
         parts.append(p)
         cut_rows.append([i + 1, round(t, 2), cl["dur"], cl["src"], cl["in"]])
         t += cl["dur"]
