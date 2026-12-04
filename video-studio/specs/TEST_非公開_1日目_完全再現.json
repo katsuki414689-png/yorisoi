@@ -1,5 +1,5 @@
 {
- "title": "【非公開テスト】参考アカウントの完全再現（1日目）",
+ "title": "【非公開テスト】参考アカウントの完全再現（1日目・0.1秒精度・元音声つき）",
  "template": "../templates/test_reference_style.json",
  "output": "../output/TEST_非公開_1日目_完全再現_hf.mp4",
  "sources": {
@@ -13,469 +13,458 @@
   {
    "src": "stairs_room",
    "in": 0.0,
-   "dur": 3.59
+   "dur": 3.5
   },
   {
    "src": "small_room",
    "in": 3.0,
-   "dur": 2.03
+   "dur": 2.1
   },
   {
    "src": "stairs_room",
    "in": 5.5,
-   "dur": 1.0
-  },
-  {
-   "src": "washroom",
-   "in": 0.5,
-   "dur": 0.5
+   "dur": 1.66
   },
   {
    "src": "kitchen",
-   "in": 4.0,
-   "dur": 4.4
+   "in": 3.5,
+   "dur": 4.74
   },
   {
    "src": "stairs_room",
    "in": 9.0,
-   "dur": 2.5
+   "dur": 2.0
   },
   {
    "src": "storage",
    "in": 0.5,
-   "dur": 1.0
+   "dur": 0.83
   },
   {
    "src": "storage",
    "in": 2.9,
-   "dur": 2.6
+   "dur": 2.77
   },
   {
    "src": "washroom",
    "in": 3.0,
-   "dur": 1.0
+   "dur": 1.03
   },
   {
    "src": "kitchen",
    "in": 9.0,
-   "dur": 2.0
+   "dur": 2.07
   },
   {
    "src": "small_room",
-   "in": 4.9,
-   "dur": 3.0
+   "in": 5.2,
+   "dur": 2.63
   },
   {
    "src": "stairs_room",
-   "in": 3.5,
-   "dur": 2.0
+   "in": 3.0,
+   "dur": 2.5
   },
   {
    "src": "washroom",
    "in": 4.5,
-   "dur": 2.4
+   "dur": 2.07
   },
   {
    "src": "kitchen",
    "in": 11.5,
-   "dur": 1.1
+   "dur": 1.7
   },
   {
    "src": "stairs_room",
-   "in": 11.5,
-   "dur": 0.9
+   "in": 11.4,
+   "dur": 1.2
   },
   {
    "src": "small_room",
-   "in": 0.0,
-   "dur": 1.0
-  },
-  {
-   "src": "small_room",
-   "in": 1.0,
-   "dur": 2.0
+   "in": 0.8,
+   "dur": 2.1
   },
   {
    "src": "stairs_room",
-   "in": 12.4,
-   "dur": 1.6
+   "in": 12.5,
+   "dur": 1.7
   },
   {
    "src": "washroom",
    "in": 6.9,
-   "dur": 1.3
+   "dur": 1.23
   },
   {
    "src": "stairs_room",
-   "in": 6.0,
-   "dur": 3.2
+   "in": 6.2,
+   "dur": 2.37
   },
   {
    "src": "storage",
-   "in": 4.2,
-   "dur": 1.6
+   "in": 3.2,
+   "dur": 2.6
   },
   {
    "src": "kitchen",
    "in": 0.5,
-   "dur": 1.4
+   "dur": 1.2
   },
   {
    "src": "kitchen",
    "in": 2.0,
-   "dur": 0.6
+   "dur": 0.4
   },
   {
    "src": "stairs_room",
-   "in": 8.0,
-   "dur": 6.3
+   "in": 7.9,
+   "dur": 6.46
   },
   {
    "src": "small_room",
-   "in": 5.9,
-   "dur": 2.0
+   "in": 5.5,
+   "dur": 2.4
   },
   {
    "src": "stairs_room",
    "in": 0.0,
-   "dur": 6.41
+   "dur": 6.08
   }
  ],
  "captions": [
   {
-   "start": 3.59,
-   "end": 4.32,
+   "start": 3.56,
+   "end": 4.23,
    "text": "春日井市で"
   },
   {
-   "start": 4.32,
-   "end": 5.02,
+   "start": 4.23,
+   "end": 4.93,
    "text": "学校帰りに"
   },
   {
-   "start": 5.02,
-   "end": 5.49,
+   "start": 4.93,
+   "end": 5.4,
    "text": "ふらっと"
   },
   {
-   "start": 5.49,
-   "end": 6.02,
+   "start": 5.4,
+   "end": 5.9,
    "text": "通える"
   },
   {
-   "start": 6.02,
-   "end": 6.49,
+   "start": 5.9,
+   "end": 6.56,
    "text": "放課後デイ"
   },
   {
-   "start": 6.49,
-   "end": 7.12,
+   "start": 6.56,
+   "end": 7.16,
    "text": "作りたくて"
   },
   {
-   "start": 7.12,
-   "end": 8.12,
+   "start": 7.16,
+   "end": 8.13,
    "text": "借りた物件は"
   },
   {
-   "start": 8.12,
-   "end": 8.89,
+   "start": 8.13,
+   "end": 8.8,
    "text": "まだ",
    "color": "yellow"
   },
   {
-   "start": 8.89,
-   "end": 10.52,
+   "start": 8.8,
+   "end": 10.7,
    "text": "空っぽ",
    "color": "yellow"
   },
   {
-   "start": 10.52,
-   "end": 11.52,
+   "start": 10.7,
+   "end": 11.43,
    "text": "家具0"
   },
   {
-   "start": 11.52,
-   "end": 12.12,
+   "start": 11.43,
+   "end": 12.03,
    "text": "準備\n70日"
   },
   {
-   "start": 12.12,
-   "end": 12.96,
+   "start": 12.03,
+   "end": 12.86,
    "text": "そんな\n私たちが"
   },
   {
-   "start": 12.96,
-   "end": 14.02,
+   "start": 12.86,
+   "end": 14.16,
    "text": "子どもの\n居場所"
   },
   {
-   "start": 14.02,
-   "end": 14.96,
+   "start": 14.16,
+   "end": 15.1,
    "text": "毎日の\n準備を"
   },
   {
-   "start": 14.96,
-   "end": 15.99,
+   "start": 15.1,
+   "end": 15.9,
    "text": "発信\nするのは"
   },
   {
-   "start": 15.99,
-   "end": 16.62,
+   "start": 15.9,
+   "end": 16.52,
    "text": "正直"
   },
   {
-   "start": 16.62,
-   "end": 17.16,
+   "start": 16.52,
+   "end": 17.06,
    "text": "不安",
    "color": "red"
   },
   {
-   "start": 17.16,
-   "end": 18.02,
+   "start": 17.06,
+   "end": 17.93,
    "text": "わからない"
   },
   {
-   "start": 18.02,
-   "end": 18.76,
+   "start": 17.93,
+   "end": 18.66,
    "text": "ことも\n多い"
   },
   {
-   "start": 18.76,
-   "end": 19.42,
+   "start": 18.66,
+   "end": 19.33,
    "text": "それでも"
   },
   {
-   "start": 19.42,
-   "end": 20.56,
+   "start": 19.33,
+   "end": 20.46,
    "text": "子どもたちの\n笑顔のために"
   },
   {
-   "start": 20.56,
-   "end": 22.16,
+   "start": 20.46,
+   "end": 22.06,
    "text": "一歩ずつ\n進みます"
   },
   {
-   "start": 22.16,
-   "end": 22.96,
+   "start": 22.06,
+   "end": 22.86,
    "text": "だから"
   },
   {
-   "start": 22.96,
-   "end": 23.46,
+   "start": 22.86,
+   "end": 23.43,
    "text": "毎日"
   },
   {
-   "start": 23.46,
-   "end": 24.02,
+   "start": 23.43,
+   "end": 24.23,
    "text": "記録します"
   },
   {
-   "start": 24.02,
-   "end": 25.06,
+   "start": 24.23,
+   "end": 24.96,
    "text": "物件の\n準備から"
   },
   {
-   "start": 25.06,
-   "end": 25.62,
+   "start": 24.96,
+   "end": 25.6,
    "text": "ここから"
   },
   {
-   "start": 25.62,
-   "end": 26.02,
+   "start": 25.6,
+   "end": 26.1,
    "text": "私たちの"
   },
   {
-   "start": 26.02,
-   "end": 26.47,
+   "start": 26.1,
+   "end": 26.56,
    "text": "本気の"
   },
   {
-   "start": 26.47,
-   "end": 27.52,
+   "start": 26.56,
+   "end": 27.53,
    "text": "70日",
    "color": "yellow"
   },
   {
-   "start": 27.52,
-   "end": 28.02,
+   "start": 27.53,
+   "end": 28.1,
    "text": "始まり\nます"
   },
   {
-   "start": 28.02,
-   "end": 29.12,
+   "start": 28.1,
+   "end": 29.03,
    "text": "この\nアカウントでは"
   },
   {
-   "start": 29.12,
-   "end": 29.92,
+   "start": 29.03,
+   "end": 30.16,
    "text": "準備の\n様子を",
    "pos": "top"
   },
   {
-   "start": 29.92,
-   "end": 30.92,
+   "start": 30.16,
+   "end": 31.06,
    "text": "ありのまま\nお届け",
    "pos": "top"
   },
   {
-   "start": 30.92,
-   "end": 32.02,
+   "start": 31.06,
+   "end": 31.96,
    "text": "部屋づくり",
    "pos": "top"
   },
   {
-   "start": 32.02,
-   "end": 33.03,
+   "start": 31.96,
+   "end": 32.93,
    "text": "スタッフ募集",
    "pos": "top"
   },
   {
-   "start": 33.03,
-   "end": 33.62,
+   "start": 32.93,
+   "end": 33.53,
    "text": "そして",
    "pos": "top"
   },
   {
-   "start": 33.62,
-   "end": 34.09,
+   "start": 33.53,
+   "end": 34.0,
    "text": "一緒に",
    "pos": "top"
   },
   {
-   "start": 34.09,
-   "end": 34.62,
+   "start": 34.0,
+   "end": 34.63,
    "text": "働く仲間",
    "pos": "top"
   },
   {
-   "start": 34.62,
-   "end": 35.53,
+   "start": 34.63,
+   "end": 35.43,
    "text": "募集予定です",
    "pos": "top"
   },
   {
-   "start": 35.53,
-   "end": 35.93,
+   "start": 35.43,
+   "end": 35.9,
    "text": "春日井の",
    "pos": "top"
   },
   {
-   "start": 35.93,
-   "end": 36.56,
+   "start": 35.9,
+   "end": 36.5,
    "text": "子どもたちが\n安心できる",
    "pos": "top"
   },
   {
-   "start": 36.56,
-   "end": 37.66,
+   "start": 36.5,
+   "end": 37.63,
    "text": "場所を\nつくる",
    "pos": "top"
   },
   {
-   "start": 37.66,
-   "end": 39.13,
+   "start": 37.63,
+   "end": 39.03,
    "text": "これから\nLINKかちがわ",
    "pos": "top"
   },
   {
-   "start": 39.13,
-   "end": 40.23,
-   "text": "一緒に\n働いてくれる",
-   "pos": "top"
+   "start": 39.03,
+   "end": 40.13,
+   "text": "一緒に\n働いてくれる"
   },
   {
-   "start": 40.23,
-   "end": 40.79,
+   "start": 40.13,
+   "end": 40.7,
    "text": "仲間"
   },
   {
-   "start": 40.79,
-   "end": 42.1,
+   "start": 40.7,
+   "end": 41.8,
    "text": "求人情報は\n近日公開"
   },
   {
-   "start": 42.1,
-   "end": 42.76,
+   "start": 41.8,
+   "end": 42.66,
    "text": "フォロー",
    "color": "yellow"
   },
   {
-   "start": 42.76,
-   "end": 43.62,
+   "start": 42.66,
+   "end": 43.66,
    "text": "して\nくださる"
   },
   {
-   "start": 43.62,
-   "end": 45.02,
+   "start": 43.66,
+   "end": 45.03,
    "text": "皆様と"
   },
   {
-   "start": 45.02,
-   "end": 45.96,
+   "start": 45.03,
+   "end": 46.0,
    "text": "一緒に\n見届けたい"
   },
   {
-   "start": 45.96,
-   "end": 46.62,
+   "start": 46.0,
+   "end": 46.6,
    "text": "70日間"
   },
   {
-   "start": 46.62,
-   "end": 47.3,
+   "start": 46.6,
+   "end": 47.2,
    "text": "オープン\nまで"
   },
   {
-   "start": 47.3,
-   "end": 48.46,
+   "start": 47.2,
+   "end": 48.36,
    "text": "毎日\n投稿します"
   },
   {
-   "start": 48.46,
-   "end": 48.96,
+   "start": 48.36,
+   "end": 48.86,
    "text": "どうか"
   },
   {
-   "start": 48.96,
-   "end": 50.13,
+   "start": 48.86,
+   "end": 50.03,
    "text": "よろしく\nお願いします",
    "color": "yellow"
   },
   {
-   "start": 50.13,
-   "end": 50.62,
+   "start": 50.03,
+   "end": 50.63,
    "text": "それでは"
   },
   {
-   "start": 50.62,
-   "end": 51.12,
+   "start": 50.63,
+   "end": 51.26,
    "text": "LINKかちがわ"
   },
   {
-   "start": 51.12,
-   "end": 51.96,
+   "start": 51.26,
+   "end": 51.86,
    "text": "いよいよ"
   },
   {
-   "start": 51.96,
-   "end": 52.7,
+   "start": 51.86,
+   "end": 52.6,
    "text": "スタート"
   },
   {
-   "start": 52.7,
-   "end": 53.9,
+   "start": 52.6,
+   "end": 53.8,
    "text": "2027年2月\nオープン予定"
   },
   {
-   "start": 53.9,
-   "end": 54.62,
+   "start": 53.8,
+   "end": 54.7,
    "text": "春日井市で\nお待ちしてます"
   }
  ],
  "overlays": [
   {
    "start": 0,
-   "end": 3.59,
+   "end": 3.5,
    "style": "tbox",
    "text": "最初の",
    "pos": [
@@ -485,7 +474,7 @@
   },
   {
    "start": 0,
-   "end": 3.59,
+   "end": 3.5,
    "style": "tbox",
    "text": "動画…！",
    "pos": [
@@ -495,7 +484,7 @@
   },
   {
    "start": 0,
-   "end": 3.59,
+   "end": 3.5,
    "style": "tbig",
    "text": "1日目",
    "pos": [
@@ -505,7 +494,7 @@
   },
   {
    "start": 0,
-   "end": 3.59,
+   "end": 3.5,
    "style": "tsub",
    "text": "私たちは70日後に放デイを\nオープンするチーム",
    "pos": [
@@ -514,8 +503,8 @@
    ]
   },
   {
-   "start": 54.62,
-   "end": 56.17,
+   "start": 54.7,
+   "end": 56.13,
    "style": "rbox",
    "text": "今日から\n頑張る",
    "pos": [
@@ -524,8 +513,8 @@
    ]
   },
   {
-   "start": 55.03,
-   "end": 56.17,
+   "start": 54.93,
+   "end": 56.13,
    "style": "remain",
    "text": "残り70日",
    "pos": [
@@ -534,8 +523,8 @@
    ]
   },
   {
-   "start": 56.17,
-   "end": 57.43,
+   "start": 56.13,
+   "end": 57.34,
    "style": "tbox",
    "text": "最初の",
    "pos": [
@@ -544,8 +533,8 @@
    ]
   },
   {
-   "start": 56.17,
-   "end": 57.43,
+   "start": 56.13,
+   "end": 57.34,
    "style": "tbox",
    "text": "動画…！",
    "pos": [
@@ -554,8 +543,8 @@
    ]
   },
   {
-   "start": 56.17,
-   "end": 57.43,
+   "start": 56.13,
+   "end": 57.34,
    "style": "tbig",
    "text": "1日目",
    "pos": [
@@ -564,8 +553,8 @@
    ]
   },
   {
-   "start": 56.17,
-   "end": 57.43,
+   "start": 56.13,
+   "end": 57.34,
    "style": "tsub",
    "text": "私たちは70日後に放デイを\nオープンするチーム",
    "pos": [
@@ -573,5 +562,11 @@
     840
    ]
   }
- ]
+ ],
+ "audio": {
+  "file": "../media/reference_recording.mp4",
+  "start": 0.47,
+  "volume": 1.0,
+  "_note": "非公開テスト専用：参考動画の音声（ナレーション・BGM）をそのまま使用。投稿禁止"
+ }
 }

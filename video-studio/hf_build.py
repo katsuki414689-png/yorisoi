@@ -173,9 +173,16 @@ tl.seek(0);
     if r.returncode != 0 or not raw.exists():
         sys.exit("HyperFrames render error:\n" + (r.stderr or r.stdout)[-3000:])
 
-    # 仕上げ：30fps・H.264・音声トラック（無音）付き・メタデータ削除
-    run(["ffmpeg", "-v", "error", "-y", "-i", str(raw), "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo",
-         "-map", "0:v", "-map", "1:a", "-t", f"{total:.3f}", "-c:v", "libx264", "-preset", "slow", "-crf", "19",
+    # 仕上げ：30fps・H.264・音声トラック付き・メタデータ削除
+    # 音声は編集指示の "audio": {"file", "start"(元ファイルの何秒目から), "volume"}。なければ無音
+    aud = spec.get("audio")
+    if aud:
+        ain = ["-ss", str(aud.get("start", 0)), "-i", str((base / aud["file"]).resolve())]
+        af = ["-af", f"volume={aud.get('volume', 1.0)},afade=t=out:st={max(total - 0.3, 0):.3f}:d=0.3"]
+    else:
+        ain, af = ["-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo"], []
+    run(["ffmpeg", "-v", "error", "-y", "-i", str(raw), *ain,
+         "-map", "0:v", "-map", "1:a", *af, "-t", f"{total:.3f}", "-c:v", "libx264", "-preset", "slow", "-crf", "19",
          "-pix_fmt", "yuv420p", "-r", str(FPS), "-c:a", "aac", "-b:a", "128k", "-map_metadata", "-1",
          "-movflags", "+faststart", str(out)])
     raw.unlink()
