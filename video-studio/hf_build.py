@@ -17,6 +17,7 @@ import csv
 import html
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -65,6 +66,7 @@ def build(spec_path, render_video=True):
     # フォント（npm の @fontsource から、指定の太さだけ）と GSAP をプロジェクト内に置く（ネット接続なしで描ける）
     fpkg = HF / "node_modules" / "@fontsource" / hf["font_package"]
     css = (fpkg / f"{hf['font_weight']}.css").read_text(encoding="utf-8")
+    css = re.sub(r",\s*url\(\./files/[^)]+\.woff\)\s*format\('woff'\)", "", css)  # .woff2 だけを使う
     (proj / "assets" / "fonts" / "font.css").write_text(css, encoding="utf-8")
     for f in (fpkg / "files").glob(f"*-{hf['font_weight']}-normal.woff2"):
         shutil.copy(f, proj / "assets" / "fonts" / "files" / f.name)
