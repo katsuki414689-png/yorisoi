@@ -1,0 +1,31 @@
+{
+  "title": "① 11/23 オープンまであと70日！（C 開業ストーリー）",
+  "template": "../templates/link_brand.json",
+  "output": "../output/2026-11-23_01_あと70日.mp4",
+  "sources": {
+    "stairs_room": "../media/IMG_7617.MOV",
+    "small_room": "../media/IMG_7618.MOV",
+    "washroom": "../media/IMG_7615.MOV"
+  },
+  "clips": [
+    { "src": "stairs_room", "in": 0.0, "dur": 3.0 },
+    { "src": "stairs_room", "in": 6.0, "dur": 5.0 },
+    { "src": "small_room", "in": 3.0, "dur": 3.5 },
+    { "src": "washroom", "in": 3.2, "dur": 3.5 },
+    { "src": "stairs_room", "in": 11.0, "dur": 3.4 }
+  ],
+  "captions": [
+    { "start": 0.0, "end": 3.0, "text": "春日井市に\n新しい放課後デイが誕生！" },
+    { "start": 3.0, "end": 8.0, "text": "子どもたちが\n安心して過ごせる場所へ" },
+    { "start": 8.0, "end": 11.5, "text": "オープンに向けて\n準備中！" },
+    { "start": 11.5, "end": 15.0, "text": "毎週月曜に\n準備の様子を\nお届けします" },
+    { "start": 15.0, "end": 18.4, "text": "2027年2月\nオープン予定" }
+  ],
+  "overlays": [
+    { "start": 0.0, "style": "badge", "text": "あと70日", "pos": [1010, 220] },
+    { "start": 15.0, "style": "sub", "text": "フォローして待っててね", "pos": [540, 920] }
+  ],
+  "end_card": { "duration": 1.6, "line": "2027年2月 春日井市にオープン予定", "cta": "フォローして待っててね" },
+  "caption_tiktok": "春日井市に新しい放課後等デイサービス「LINKかちがわ」が2027年2月にオープン予定です。オープンまでの準備の様子を、毎週お届けします。 #放課後等デイサービス #放デイ #春日井市 #春日井 #開業準備 #LINKかちがわ",
+  "caption_instagram": "春日井市に新しい放課後等デイサービス「LINKかちがわ」が2027年2月にオープン予定です。放課後等デイサービスは、支援が必要な小学生〜高校生が、放課後や学校が休みの日に過ごす場所です。フォローして、オープンまでの日々を見守ってください。 #放課後等デイサービス #放デイ #春日井市 #春日井 #開業準備 #LINKかちがわ"
+}

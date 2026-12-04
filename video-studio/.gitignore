@@ -1,0 +1,8 @@
+# 撮影素材・完成動画・フォントはリポジトリに入れない（個人情報・容量のため）
+media/*
+!media/.gitkeep
+output/*
+!output/.gitkeep
+fonts/*
+!fonts/.gitkeep
+__pycache__/

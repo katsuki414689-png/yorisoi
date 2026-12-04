@@ -1,0 +1,93 @@
+{
+  "name": "LINKかちがわ ブランド標準",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "font": {
+    "name": "Noto Sans CJK JP Black",
+    "file": "NotoSansCJK-Black.ttc"
+  },
+  "colors": {
+    "white": "#FFFFFF",
+    "orange": "#F08A24",
+    "brown": "#5A3A1E",
+    "yellow": "#FFF100",
+    "red": "#E60012",
+    "cream": "#FFF8F0",
+    "dark": "#333333"
+  },
+  "caption": {
+    "positions": {
+      "top": 400,
+      "mid": 640,
+      "low": 900
+    },
+    "default_position": "mid",
+    "auto_size": {
+      "width_ratio": 0.84,
+      "glyph_ratio": 0.69,
+      "min": 90,
+      "max": 300
+    },
+    "fill": "white",
+    "outline": {
+      "color": "orange",
+      "width": 7
+    },
+    "back_outline": {
+      "color": "brown",
+      "width": 14,
+      "shadow": 4
+    },
+    "pop": true
+  },
+  "overlay_styles": {
+    "badge": {
+      "size": 84,
+      "text": "white",
+      "box": "orange",
+      "padding": 16,
+      "align": 9
+    },
+    "label": {
+      "size": 78,
+      "text": "white",
+      "box": "dark",
+      "padding": 14,
+      "align": 7
+    },
+    "sub": {
+      "size": 84,
+      "text": "white",
+      "outline": "brown",
+      "outline_width": 8,
+      "align": 5
+    }
+  },
+  "end_card": {
+    "background": "cream",
+    "title": {
+      "text": "LINKかちがわ",
+      "size": 200,
+      "color": "orange",
+      "y": 820
+    },
+    "line": {
+      "size": 82,
+      "color": "brown",
+      "y": 1000
+    },
+    "cta": {
+      "size": 80,
+      "text": "white",
+      "box": "orange",
+      "y": 1150
+    }
+  },
+  "review": {
+    "min_duration": 10,
+    "max_duration": 60
+  }
+}

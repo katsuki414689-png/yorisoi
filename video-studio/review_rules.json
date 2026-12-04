@@ -1,0 +1,20 @@
+{
+  "caption_max_width_ratio": 0.92,
+  "caption_safe_top_ratio": 0.08,
+  "caption_safe_bottom_ratio": 0.72,
+  "caption_min_seconds": 0.4,
+  "caption_max_chars_per_second": 14,
+  "forbidden_phrases": [
+    { "pattern": "必ず", "level": "block", "reason": "効果の断定になる" },
+    { "pattern": "絶対", "level": "warn", "reason": "効果の断定に読める場合は不可" },
+    { "pattern": "治る", "level": "block", "reason": "医療的な効果の表現" },
+    { "pattern": "改善します", "level": "block", "reason": "効果の断定になる" },
+    { "pattern": "No.1", "level": "block", "reason": "根拠のない最上級表現" },
+    { "pattern": "日本一", "level": "block", "reason": "根拠のない最上級表現" },
+    { "pattern": "見学受付中", "level": "block", "reason": "見学の受付開始前", "unless_reception_open": "visit" },
+    { "pattern": "見学・お問い合わせ受付中", "level": "block", "reason": "受付開始前", "unless_reception_open": "visit" },
+    { "pattern": "応募受付中", "level": "block", "reason": "求人の受付開始前", "unless_reception_open": "recruit" },
+    { "pattern": "受付中", "level": "warn", "reason": "受付状態と合っているか確認" }
+  ],
+  "claims_to_confirm": ["定員", "送迎", "時給", "月給", "給与", "利用料", "無料", "1割", "資格", "未経験", "残業", "休日", "募集", "求人", "オープン予定", "2027年2月"]
+}

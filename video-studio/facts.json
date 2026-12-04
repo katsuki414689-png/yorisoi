@@ -1,0 +1,13 @@
+{
+  "_説明": "事実台帳（動画用の簡易版）。管理者が確定した事実だけを status: confirmed にする。管理画面ができたらそちらに移す。",
+  "opening_date": { "value": "2027-02-01", "status": "tentative" },
+  "location": { "value": "愛知県春日井市", "status": "confirmed" },
+  "service": { "value": "放課後等デイサービス（小学生〜高校生）", "status": "confirmed" },
+  "reception": {
+    "_値": "not_started（受付前） / open（受付中） / closed（終了）",
+    "inquiry": "not_started",
+    "visit": "not_started",
+    "recruit": "not_started"
+  },
+  "confirmed_facts": []
+}
