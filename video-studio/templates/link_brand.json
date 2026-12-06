@@ -64,6 +64,13 @@
       "outline": "brown",
       "outline_width": 8,
       "align": 5
+    },
+    "title": {
+      "size": 140,
+      "text": "white",
+      "outline": "orange",
+      "outline_width": 10,
+      "align": 5
     }
   },
   "end_card": {
@@ -113,6 +120,10 @@
       "sub": {
         "anchor": "center",
         "css": "display:inline-block;font-size:58px;color:#fff;-webkit-text-stroke:12px #5A3A1E;paint-order:stroke fill"
+      },
+      "title": {
+        "anchor": "center",
+        "css": "display:inline-block;font-size:104px;color:#fff;-webkit-text-stroke:16px #F08A24;paint-order:stroke fill;text-shadow:6px 6px 0 #5A3A1E,-6px 6px 0 #5A3A1E,6px -6px 0 #5A3A1E,-6px -6px 0 #5A3A1E,0 10px 14px rgba(0,0,0,.35)"
       }
     }
   }

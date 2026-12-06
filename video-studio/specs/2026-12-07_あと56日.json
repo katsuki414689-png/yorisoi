@@ -1,0 +1,295 @@
+{
+  "title": "② 12/7 オープンまであと56日！（日記・アフレコ）",
+  "template": "../templates/link_brand.json",
+  "output": "../output/2026-12-07_あと56日.mp4",
+  "sources": {
+    "stairs_room": "../media/IMG_7617.MOV",
+    "small_room": "../media/IMG_7618.MOV",
+    "washroom": "../media/IMG_7615.MOV",
+    "kitchen": "../media/IMG_7616.MOV",
+    "storage": "../media/IMG_7619.MOV"
+  },
+  "audio": {
+    "file": "../media/vo_2026-12-07.m4a",
+    "start": 0,
+    "volume": 1.0
+  },
+  "clips": [
+    {
+      "src": "stairs_room",
+      "in": 0.0,
+      "dur": 3.2,
+      "note": "階段"
+    },
+    {
+      "src": "stairs_room",
+      "in": 7.9,
+      "dur": 1.5,
+      "note": "大部屋へ入る"
+    },
+    {
+      "src": "stairs_room",
+      "in": 9.4,
+      "dur": 2.6,
+      "note": "大部屋"
+    },
+    {
+      "src": "small_room",
+      "in": 0.3,
+      "dur": 1.45,
+      "note": "小部屋の扉"
+    },
+    {
+      "src": "small_room",
+      "in": 3.2,
+      "dur": 2.4,
+      "note": "小部屋"
+    },
+    {
+      "src": "small_room",
+      "in": 5.6,
+      "dur": 1.25,
+      "note": "小部屋"
+    },
+    {
+      "src": "stairs_room",
+      "in": 5.4,
+      "dur": 2.52,
+      "note": "廊下"
+    },
+    {
+      "src": "stairs_room",
+      "in": 12.0,
+      "dur": 1.2,
+      "note": "大部屋"
+    },
+    {
+      "src": "washroom",
+      "in": 2.6,
+      "dur": 3.64,
+      "note": "洗面"
+    },
+    {
+      "src": "storage",
+      "in": 2.4,
+      "dur": 2.29,
+      "note": "収納"
+    },
+    {
+      "src": "kitchen",
+      "in": 3.6,
+      "dur": 2.23,
+      "note": "収納棚"
+    },
+    {
+      "src": "small_room",
+      "in": 6.8,
+      "dur": 1.08,
+      "note": "小部屋の窓"
+    },
+    {
+      "src": "stairs_room",
+      "in": 12.75,
+      "dur": 1.6,
+      "note": "大部屋"
+    },
+    {
+      "src": "stairs_room",
+      "in": 3.2,
+      "dur": 2.36,
+      "note": "階段を上がりきる"
+    },
+    {
+      "src": "kitchen",
+      "in": 7.8,
+      "dur": 2.32,
+      "note": "廊下"
+    },
+    {
+      "src": "kitchen",
+      "in": 10.6,
+      "dur": 2.5,
+      "note": "廊下の奥"
+    },
+    {
+      "src": "stairs_room",
+      "in": 10.4,
+      "dur": 3.82,
+      "note": "大部屋全体"
+    },
+    {
+      "src": "small_room",
+      "in": 4.0,
+      "dur": 2.94,
+      "note": "小部屋"
+    }
+  ],
+  "captions": [
+    {
+      "start": 0.62,
+      "end": 2.2,
+      "text": "春日井市で",
+      "size": 150
+    },
+    {
+      "start": 2.2,
+      "end": 3.2,
+      "text": "学校帰りに",
+      "size": 150
+    },
+    {
+      "start": 3.2,
+      "end": 4.7,
+      "text": "ふらっと通える",
+      "size": 150
+    },
+    {
+      "start": 4.7,
+      "end": 5.85,
+      "text": "放課後デイを",
+      "size": 150
+    },
+    {
+      "start": 5.85,
+      "end": 7.3,
+      "text": "作っています",
+      "size": 150
+    },
+    {
+      "start": 7.3,
+      "end": 8.75,
+      "text": "借りた物件は",
+      "size": 150
+    },
+    {
+      "start": 8.75,
+      "end": 11.15,
+      "text": "まだ空っぽ",
+      "size": 150
+    },
+    {
+      "start": 11.15,
+      "end": 12.4,
+      "text": "家具もゼロ",
+      "size": 150
+    },
+    {
+      "start": 12.4,
+      "end": 14.92,
+      "text": "ここから56日で",
+      "size": 150
+    },
+    {
+      "start": 14.92,
+      "end": 16.12,
+      "text": "子どもたちが",
+      "size": 150
+    },
+    {
+      "start": 16.12,
+      "end": 17.88,
+      "text": "安心して過ごせる\n場所に",
+      "size": 150
+    },
+    {
+      "start": 17.88,
+      "end": 19.76,
+      "text": "変えていきます",
+      "size": 150
+    },
+    {
+      "start": 19.76,
+      "end": 22.05,
+      "text": "正直、\n不安もあります",
+      "size": 150
+    },
+    {
+      "start": 22.05,
+      "end": 24.28,
+      "text": "わからないことも\n多い",
+      "size": 150
+    },
+    {
+      "start": 24.28,
+      "end": 25.36,
+      "text": "それでも",
+      "size": 150
+    },
+    {
+      "start": 25.36,
+      "end": 26.96,
+      "text": "子どもたちの\n笑顔のために",
+      "size": 150
+    },
+    {
+      "start": 26.96,
+      "end": 29.32,
+      "text": "一歩ずつ\n進みます",
+      "size": 150
+    },
+    {
+      "start": 29.32,
+      "end": 30.02,
+      "text": "このアカウントでは",
+      "size": 139
+    },
+    {
+      "start": 30.02,
+      "end": 31.64,
+      "text": "準備の様子を",
+      "size": 150
+    },
+    {
+      "start": 31.64,
+      "end": 34.14,
+      "text": "ありのまま\nお届けします",
+      "size": 150
+    },
+    {
+      "start": 34.14,
+      "end": 37.96,
+      "text": "2027年2月\nオープン予定です",
+      "size": 150
+    },
+    {
+      "start": 37.96,
+      "end": 39.2,
+      "text": "よかったら\nフォローして",
+      "size": 150
+    },
+    {
+      "start": 39.2,
+      "end": 40.9,
+      "text": "見届けてください",
+      "size": 150
+    }
+  ],
+  "overlays": [
+    {
+      "start": 0.0,
+      "end": 3.2,
+      "style": "title",
+      "text": "オープンまで\nあと56日！",
+      "pos": [
+        540,
+        330
+      ]
+    },
+    {
+      "start": 3.2,
+      "style": "badge",
+      "text": "あと56日",
+      "pos": [
+        1010,
+        220
+      ]
+    }
+  ],
+  "end_card": {
+    "duration": 1.6,
+    "line": "2027年2月 春日井市にオープン予定",
+    "cta": "フォローして見届けてね"
+  },
+  "caption_tiktok": "春日井市に新しい放課後等デイサービス「LINKかちがわ」が2027年2月にオープン予定です。オープンまでの準備を、毎日お届けします。 #放課後等デイサービス #放デイ #春日井市 #開業準備 #LINKかちがわ",
+  "caption_instagram": "春日井市に新しい放課後等デイサービス「LINKかちがわ」が2027年2月にオープン予定です。オープンまでの準備を、毎日お届けします。 #放課後等デイサービス #放デイ #春日井市 #開業準備 #LINKかちがわ"
+}
