@@ -178,7 +178,7 @@ tl.seek(0);
     aud = spec.get("audio")
     if aud:
         ain = ["-ss", str(aud.get("start", 0)), "-i", str((base / aud["file"]).resolve())]
-        af = ["-af", f"volume={aud.get('volume', 1.0)},afade=t=out:st={max(total - 0.3, 0):.3f}:d=0.3"]
+        af = ["-af", f"volume={aud.get('volume', 1.0)},apad,afade=t=out:st={max(total - 0.3, 0):.3f}:d=0.3"]
     else:
         ain, af = ["-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo"], []
     run(["ffmpeg", "-v", "error", "-y", "-i", str(raw), *ain,
