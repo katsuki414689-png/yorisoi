@@ -19,5 +19,14 @@
     "visit": "not_started",
     "recruit": "not_started"
   },
-  "confirmed_facts": []
+  "confirmed_facts": [
+    {
+      "fact": "2階の流し台のある部屋は元調理場で、調理実習ができる",
+      "source": "管理者（2026-12-06）"
+    },
+    {
+      "fact": "物件は1階フロアと2階（大部屋・小部屋・洗面とトイレ・元調理場）",
+      "source": "管理者（2026-12-06）"
+    }
+  ]
 }
