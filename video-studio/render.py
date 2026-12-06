@@ -73,6 +73,24 @@ def srt_ts(t):
     return f"{h:02d}:{m:02d}:{s:02d},{ms:03d}"
 
 
+def zoom_vf(cl):
+    """クリップの "zoom": [倍率, 横の位置0〜1, 縦の位置0〜1]。素材の一部を拡大して切り取る"""
+    z = cl.get("zoom")
+    if not z:
+        return ""
+    k, fx, fy = z
+    return f"crop=iw/{k}:ih/{k}:(iw-iw/{k})*{fx}:(ih-ih/{k})*{fy},"
+
+
+def look_vf(spec):
+    """編集指示の "look": {"saturation", "contrast", "brightness", "vignette"}。動画全体の色味"""
+    lk = spec.get("look")
+    if not lk:
+        return ""
+    f = f",eq=saturation={lk.get('saturation', 1)}:contrast={lk.get('contrast', 1)}:brightness={lk.get('brightness', 0)}"
+    return f + (",vignette=PI/4.5" if lk.get("vignette") else "")
+
+
 def caption_y(cap, tpl):
     pos = cap.get("pos", tpl["caption"]["default_position"])
     return pos if isinstance(pos, (int, float)) else tpl["caption"]["positions"][pos]
@@ -169,8 +187,8 @@ def main():
     parts, t, cut_rows = [], 0.0, []
     for i, cl in enumerate(spec["clips"]):
         src = sources[cl["src"]]
-        vf = (TONEMAP + "," if hdr[cl["src"]] else "") + \
-            f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},setsar=1,format=yuv420p"
+        vf = (TONEMAP + "," if hdr[cl["src"]] else "") + zoom_vf(cl) + \
+            f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},setsar=1" + look_vf(spec) + ",format=yuv420p"
         p = work / f"seg{i:03d}.mp4"
         run(["ffmpeg", "-v", "error", "-y", "-ss", str(cl["in"]), "-t", str(cl["dur"]), "-i", str(src),
              "-vf", vf, "-an", "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709", "-c:v", "libx264", "-preset", "medium", "-crf", "18", str(p)])

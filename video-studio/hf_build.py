@@ -42,6 +42,19 @@ def lines_html(text, cls=None):
     return "<br>".join(parts)
 
 
+def clip_style(c, spec):
+    """zoom（素材の一部を拡大）と look（全体の色味）を CSS にする。render.py の zoom_vf / look_vf と同じ見た目"""
+    css = []
+    if c.get("zoom"):
+        k, fx, fy = c["zoom"]
+        css.append(f"transform:scale({k});transform-origin:{fx * 100:.0f}% {fy * 100:.0f}%")
+    lk = spec.get("look")
+    if lk:
+        css.append(f"filter:saturate({lk.get('saturation', 1)}) contrast({lk.get('contrast', 1)}) "
+                   f"brightness({1 + lk.get('brightness', 0)})")
+    return f' style="{";".join(css)}"' if css else ""
+
+
 def build(spec_path, render_video=True):
     spec = load_json(spec_path)
     base = spec_path.parent
@@ -79,9 +92,11 @@ def build(spec_path, render_video=True):
     els, anim, t = [], [], 0.0
     for i, c in enumerate(spec["clips"]):
         els.append(f'<video id="v{i}" class="clip media" src="assets/{c["src"]}.mp4" data-start="{t:.3f}" '
-                   f'data-duration="{c["dur"]}" data-media-start="{c["in"]}" muted playsinline></video>')
+                   f'data-duration="{c["dur"]}" data-media-start="{c["in"]}"{clip_style(c, spec)} muted playsinline></video>')
         t += c["dur"]
     cap = hf["caption"]
+    if (spec.get("look") or {}).get("vignette"):
+        els.append(f'<div class="clip vignette" data-start="0" data-duration="{body}"></div>')
     for i, cp in enumerate(spec.get("captions", [])):
         size = cp.get("size") or auto_size(cp["text"], tpl)
         px = round(size * glyph)
@@ -140,6 +155,7 @@ html, body {{ width: {W}px; height: {H}px; overflow: hidden; background: #000; }
 .cap .inner {{ display: inline-block; }}
 .ov {{ position: absolute; z-index: 20; white-space: nowrap; line-height: 1.25; }}
 .endcard {{ position: absolute; inset: 0; z-index: 5; }}
+.vignette {{ position: absolute; inset: 0; z-index: 1; box-shadow: inset 0 0 260px 60px rgba(0,0,0,.55); }}
 .end-title, .end-line {{ position: absolute; left: 0; width: {W}px; transform: translateY(-50%); text-align: center; }}
 .end-cta {{ display: inline-block; padding: 10px 26px; border-radius: 10px; }}
 {classes}
