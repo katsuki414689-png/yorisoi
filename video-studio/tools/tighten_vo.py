@@ -1,5 +1,6 @@
 import sys, subprocess, numpy as np, re, json
 src, sil_txt, words_json, out, brk, tempo = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4], float(sys.argv[5]), float(sys.argv[6])
+COMMA = float(sys.argv[7]) if len(sys.argv)>7 else 0.25
 SR=48000
 raw=subprocess.run(["ffmpeg","-v","error","-i",src,"-f","f32le","-ac","1","-ar",str(SR),"-"],capture_output=True).stdout
 a=np.frombuffer(raw,np.float32).copy()
@@ -19,7 +20,7 @@ for s,e in m:
     d=e-s
     if s<0.01: t=max(e-0.12,0); continue
     is_break = (any(s-0.45<=x<=e+0.1 for x in ends) and d>=0.3) or any(abs(s-x)<0.05 for x in (8.72,60.39,50.07))
-    target = brk*tempo if is_break else min(d,0.25)
+    target = brk*tempo if is_break else min(d,COMMA)
     if target>d:   # pause too short: keep it whole and add silence
         keep.append((t,e)); keep.append(("pad",target-d)); t=e
     else:
