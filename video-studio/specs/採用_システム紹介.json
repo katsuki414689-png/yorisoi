@@ -1,0 +1,219 @@
+{
+  "title": "採用：オープニングスタッフ大募集（仮版・音声なし）",
+  "template": "../templates/link_brand_sky.json",
+  "output": "../output/採用_システム紹介_仮版.mp4",
+  "sources": {
+    "big_room": "../media/koji1/IMG_7830.mov",
+    "p_room_a": "../media/koji1/photo_7838.mp4",
+    "p_ceiling": "../media/koji1/photo_7846.mp4",
+    "il1": "../media/recruit/c_il1.mp4",
+    "riyo": "../media/recruit/c_riyo.mp4",
+    "sogei": "../media/recruit/c_sogei.mp4",
+    "nisshi": "../media/recruit/c_nisshi.mp4",
+    "game": "../media/recruit/c_game.mp4",
+    "il2": "../media/recruit/c_il2.mp4",
+    "il3": "../media/recruit/c_il3.mp4",
+    "fukuri": "../media/recruit/c_fukuri.mp4",
+    "il5": "../media/recruit/c_il5.mp4",
+    "profile": "../media/recruit/c_profile.mp4"
+  },
+  "clips": [
+    {
+      "src": "big_room",
+      "in": 0.0,
+      "dur": 4.0,
+      "note": "2階フロア（オープニング）"
+    },
+    {
+      "src": "p_room_a",
+      "in": 0.0,
+      "dur": 2.5,
+      "note": "2階フロア（写真）"
+    },
+    {
+      "src": "p_ceiling",
+      "in": 0.0,
+      "dur": 2.5,
+      "note": "天井のLED（写真）"
+    },
+    {
+      "src": "il1",
+      "in": 0,
+      "dur": 4.0,
+      "note": "ChatGPT①システム化"
+    },
+    {
+      "src": "riyo",
+      "in": 0,
+      "dur": 4.0,
+      "note": "利用希望表（仮・差し替え）"
+    },
+    {
+      "src": "sogei",
+      "in": 0,
+      "dur": 4.0,
+      "note": "送迎表（仮・差し替え）"
+    },
+    {
+      "src": "nisshi",
+      "in": 0,
+      "dur": 4.0,
+      "note": "業務日誌（仮・差し替え）"
+    },
+    {
+      "src": "game",
+      "in": 0,
+      "dur": 6.0,
+      "note": "療育ゲーム（仮・差し替え）"
+    },
+    {
+      "src": "il2",
+      "in": 0,
+      "dur": 5.0,
+      "note": "ChatGPT②子どもと向き合う"
+    },
+    {
+      "src": "il3",
+      "in": 0,
+      "dur": 5.0,
+      "note": "ChatGPT③ミーティング"
+    },
+    {
+      "src": "fukuri",
+      "in": 0,
+      "dur": 10.0,
+      "note": "ChatGPT④福利厚生"
+    },
+    {
+      "src": "il5",
+      "in": 0,
+      "dur": 4.0,
+      "note": "ChatGPT⑤呼びかけ"
+    },
+    {
+      "src": "profile",
+      "in": 0,
+      "dur": 3.0,
+      "note": "プロフィール欄へ案内"
+    }
+  ],
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "オープニングスタッフ\n大募集！",
+      "pos": "mid"
+    },
+    {
+      "start": 4.0,
+      "end": 6.5,
+      "text": "2027年2月\n春日井市にオープン予定"
+    },
+    {
+      "start": 6.5,
+      "end": 9.0,
+      "text": "放課後等デイサービス\nLINKかちがわです"
+    },
+    {
+      "start": 9.0,
+      "end": 13.0,
+      "text": "毎日の業務は、\nすべてシステム化！",
+      "pos": 400
+    },
+    {
+      "start": 13.0,
+      "end": 17.0,
+      "text": "利用希望表",
+      "pos": 400
+    },
+    {
+      "start": 17.0,
+      "end": 21.0,
+      "text": "送迎表",
+      "pos": 400
+    },
+    {
+      "start": 21.0,
+      "end": 25.0,
+      "text": "業務日誌",
+      "pos": 400
+    },
+    {
+      "start": 25.0,
+      "end": 31.0,
+      "text": "オリジナルの\n療育ゲームも作りました",
+      "pos": 400
+    },
+    {
+      "start": 31.0,
+      "end": 33.5,
+      "text": "書類に追われる時間を\n減らして",
+      "pos": 400
+    },
+    {
+      "start": 33.5,
+      "end": 36.0,
+      "text": "子どもと向き合う時間を\nしっかり確保",
+      "pos": 400
+    },
+    {
+      "start": 36.0,
+      "end": 41.0,
+      "text": "職員どうしの\nミーティング時間も",
+      "pos": 400
+    },
+    {
+      "start": 41.0,
+      "end": 43.0,
+      "text": "福利厚生も充実！",
+      "pos": 330
+    },
+    {
+      "start": 43.0,
+      "end": 45.0,
+      "text": "研修制度完備",
+      "pos": 330
+    },
+    {
+      "start": 45.0,
+      "end": 47.0,
+      "text": "育児休暇",
+      "pos": 330
+    },
+    {
+      "start": 47.0,
+      "end": 49.0,
+      "text": "介護休暇",
+      "pos": 330
+    },
+    {
+      "start": 49.0,
+      "end": 51.0,
+      "text": "有給休暇は\n初月から付与",
+      "pos": 310,
+      "size": 110
+    },
+    {
+      "start": 51.0,
+      "end": 55.0,
+      "text": "一緒に、新しい放デイを\nつくりませんか？",
+      "pos": 1180
+    },
+    {
+      "start": 55.0,
+      "end": 58.0,
+      "text": "採用ページは\nプロフィール欄から！",
+      "pos": 400
+    }
+  ],
+  "overlays": [],
+  "end_card": {
+    "duration": 2.0,
+    "line": "2027年2月 春日井市にオープン予定",
+    "cta": "採用ページはプロフィール欄から"
+  },
+  "script": "台本/採用_システム紹介_叩き台.md",
+  "narration_note": "仮版：アフレコ音声なし。システム画面4つ（利用希望表・送迎表・業務日誌・療育ゲーム）は仮の絵。届いたら差し替え。",
+  "caption_tiktok": "【オープニングスタッフ大募集！】2027年2月、春日井市にオープン予定の放課後等デイサービス「LINKかちがわ」。利用希望表・送迎表・業務日誌など、毎日の業務はすべてシステム化。子どもと向き合う時間、職員どうしのミーティング時間をしっかり確保できます。研修制度完備・育児休暇・介護休暇・有給休暇は初月から付与。採用ページはプロフィール欄のリンクから！ #放課後等デイサービス #放デイ #求人 #オープニングスタッフ #春日井市 #LINKかちがわ",
+  "caption_instagram": "【オープニングスタッフ大募集！】2027年2月、春日井市にオープン予定の放課後等デイサービス「LINKかちがわ」。利用希望表・送迎表・業務日誌など、毎日の業務はすべてシステム化。子どもと向き合う時間、職員どうしのミーティング時間をしっかり確保できます。研修制度完備・育児休暇・介護休暇・有給休暇は初月から付与。採用ページはプロフィール欄のリンクから！ #放課後等デイサービス #放デイ #求人 #オープニングスタッフ #春日井市 #LINKかちがわ"
+}
