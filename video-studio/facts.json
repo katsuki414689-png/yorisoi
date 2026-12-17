@@ -17,7 +17,8 @@
     "_値": "not_started（受付前） / open（受付中） / closed（終了）",
     "inquiry": "not_started",
     "visit": "not_started",
-    "recruit": "not_started"
+    "recruit": "open",
+    "_recruit_note": "採用ページ公開済み（管理者 2026-12-17）。案内は「プロフィール欄のリンクから」"
   },
   "confirmed_facts": [
     {
@@ -39,6 +40,24 @@
     {
       "fact": "電気は1階・2階のすべての部屋でLEDに入れ替えた",
       "source": "管理者（2026-12-14）"
+    },
+    {
+      "fact": "利用希望表・送迎表・業務日誌など、日々の業務はすべてシステム化している",
+      "source": "管理者（2026-12-17）"
+    },
+    {
+      "fact": "オリジナルの療育ゲームを作成済み",
+      "source": "管理者（2026-12-17）"
     }
-  ]
+  ],
+  "benefits": {
+    "value": [
+      "研修制度完備",
+      "育児休暇",
+      "介護休暇",
+      "有給休暇は初月から支給"
+    ],
+    "status": "confirmed",
+    "source": "管理者（2026-12-17）"
+  }
 }
