@@ -1,0 +1,156 @@
+{
+  "title": "看板がつきました（看板の取りつけ）",
+  "template": "../templates/link_brand_sky.json",
+  "output": "../output/看板の取りつけ.mp4",
+  "sources": {
+    "p_before": "../media/kanban/p_before.mp4",
+    "v_a": "../media/kanban/v_a.mp4",
+    "v_b": "../media/kanban/v_b.mp4",
+    "v_c": "../media/kanban/v_c.mp4",
+    "p_close": "../media/kanban/p_close.mp4",
+    "p_front": "../media/kanban/p_front.mp4",
+    "p_full": "../media/kanban/p_full.mp4",
+    "c_clean1": "../media/kanban/c_clean1.mp4",
+    "c_clean3": "../media/kanban/c_clean3.mp4",
+    "c_cleanp": "../media/kanban/c_cleanp.mp4"
+  },
+  "clips": [
+    {
+      "src": "p_before",
+      "in": 0,
+      "dur": 3.0,
+      "note": "取りつけ前の看板（前の文字・窓の中の人をぼかし）"
+    },
+    {
+      "src": "c_clean1",
+      "in": 0,
+      "dur": 3.75,
+      "note": "看板のお掃除（2倍速・後ろ姿）"
+    },
+    {
+      "src": "c_cleanp",
+      "in": 0,
+      "dur": 2.0,
+      "note": "お掃除（写真・後ろ姿）"
+    },
+    {
+      "src": "c_clean3",
+      "in": 0,
+      "dur": 2.5,
+      "note": "お掃除（2倍速・顔が映る5秒以降はカット）"
+    },
+    {
+      "src": "v_a",
+      "in": 0,
+      "dur": 2.0,
+      "note": "取りつけ開始（5倍速）"
+    },
+    {
+      "src": "v_b",
+      "in": 0,
+      "dur": 7.7,
+      "note": "取りつけ作業（5倍速・顔が映る10〜16.5秒はカット）"
+    },
+    {
+      "src": "v_c",
+      "in": 0,
+      "dur": 6.95,
+      "note": "文字が見えてくる（3倍速）"
+    },
+    {
+      "src": "p_close",
+      "in": 0,
+      "dur": 3.0,
+      "note": "看板のアップ"
+    },
+    {
+      "src": "p_front",
+      "in": 0,
+      "dur": 2.5,
+      "note": "入口の正面（反射のナンバーをぼかし）"
+    },
+    {
+      "src": "p_full",
+      "in": 0,
+      "dur": 3.0,
+      "note": "建物全体（反射のナンバーをぼかし）"
+    }
+  ],
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "入口の看板に…",
+      "pos": 400
+    },
+    {
+      "start": 3.0,
+      "end": 6.75,
+      "text": "まずは、看板を\nピカピカに！",
+      "pos": 400
+    },
+    {
+      "start": 6.75,
+      "end": 11.25,
+      "text": "すみずみまで\nきれいにします",
+      "pos": 400
+    },
+    {
+      "start": 11.25,
+      "end": 13.25,
+      "text": "いよいよ、\n看板の取りつけ！",
+      "pos": 1180
+    },
+    {
+      "start": 13.25,
+      "end": 16.85,
+      "text": "位置を合わせて…",
+      "pos": 1180
+    },
+    {
+      "start": 16.85,
+      "end": 20.95,
+      "text": "ていねいに\n取りつけていきます",
+      "pos": 1180
+    },
+    {
+      "start": 20.95,
+      "end": 24.55,
+      "text": "LINKの文字が\n見えてきた！",
+      "pos": 1180
+    },
+    {
+      "start": 24.55,
+      "end": 27.9,
+      "text": "もう少し…！",
+      "pos": 1180
+    },
+    {
+      "start": 27.9,
+      "end": 30.9,
+      "text": "LINKかちがわの\n看板がつきました！",
+      "pos": 400
+    },
+    {
+      "start": 30.9,
+      "end": 33.4,
+      "text": "2027年2月\nオープン予定です",
+      "pos": 400
+    },
+    {
+      "start": 33.4,
+      "end": 36.4,
+      "text": "完成まで、\n見守ってくださいね",
+      "pos": 400
+    }
+  ],
+  "overlays": [],
+  "end_card": {
+    "duration": 2.0,
+    "line": "2027年2月 春日井市にオープン予定",
+    "cta": "フォローして見守ってね"
+  },
+  "narration_note": "アフレコなし（字幕のみ）。投稿時にアプリ内の音楽（ビジネスアカウントは商用利用できる楽曲）を付ける想定。",
+  "caption_tiktok": "看板をピカピカにお掃除して、LINKかちがわの看板がつきました！入口がぐっと「LINKかちがわ」らしくなりました。2027年2月、春日井市にオープン予定の放課後等デイサービスです。完成まで見守ってくださいね。 #放課後等デイサービス #放デイ #春日井市 #LINKかちがわ #看板 #オープン準備",
+  "caption_instagram": "看板をピカピカにお掃除して、LINKかちがわの看板がつきました！入口がぐっと「LINKかちがわ」らしくなりました。2027年2月、春日井市にオープン予定の放課後等デイサービスです。完成まで見守ってくださいね。 #放課後等デイサービス #放デイ #春日井市 #LINKかちがわ #看板 #オープン準備"
+}
